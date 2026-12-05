@@ -1,0 +1,54 @@
+/* Dfus Tarbut · letterpress */
+:root {
+  --bg: #e9e7e1; --fg: #1b2a41; --muted: #5d6470; --line: rgba(27, 42, 65, .16);
+  --accent: #0f7c86; --on-accent: #fff; --metal: #8e9399;
+  --display: "Frank Ruhl Libre", serif; --display-weight: 900; --text: "Assistant", system-ui, sans-serif;
+  --radius: 2px;
+}
+.brand__sort { width: 30px; height: 34px; display: grid; place-items: center; background: linear-gradient(160deg, #a9adb3, #6f747b); color: #2b2f35; font-size: 20px; transform: scaleX(-1); border-radius: 2px; box-shadow: inset 0 -3px 0 rgba(0,0,0,.2); }
+
+/* hero */
+.hero { height: 240vh; }
+.hero__stage { position: sticky; top: 0; height: 100svh; display: flex; flex-direction: column; justify-content: center; padding: 100px var(--pad) 40px; overflow: hidden;
+  background: radial-gradient(120% 80% at 50% 40%, #f1efe9, var(--bg)); }
+.hero__stage::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .35;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .15 0 0 0 0 .2 0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.press { display: flex; flex-wrap: wrap; gap: .25em .4em; font-family: var(--display); font-weight: 900; font-size: clamp(64px, 13vw, 220px); line-height: 1; perspective: 1400px; }
+.word { display: flex; gap: .04em; }
+.sort { position: relative; display: inline-block; width: .78em; height: 1.08em; font-style: normal; transform-style: preserve-3d; transform: rotateY(calc(var(--f, 0) * 180deg)); }
+.sort b, .sort s { position: absolute; inset: 0; display: grid; place-items: center; text-decoration: none; backface-visibility: hidden; -webkit-backface-visibility: hidden; font-weight: 900; }
+/* face 1: the metal sort, glyph cast in reverse */
+.sort b { background: linear-gradient(160deg, #b4b8be 0%, #8b9097 55%, #6c7178 100%); color: #3a3f46; border-radius: .04em;
+  box-shadow: inset 0 -.06em 0 rgba(0,0,0,.25), inset 0 .03em 0 rgba(255,255,255,.35), 0 .05em .08em rgba(0,0,0,.25);
+  text-shadow: 0 1px 0 rgba(255,255,255,.4); transform: scaleX(-1); }
+/* face 2: the impression on paper (reverse of a reverse reads correctly) */
+.sort s { transform: rotateY(180deg); color: var(--fg); text-shadow: 0 .015em 0 rgba(255,255,255,.6), 0 -.01em 0 rgba(0,0,0,.25); opacity: var(--ink, 1); }
+.hero__foot { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin-top: clamp(30px, 6vh, 70px);
+  opacity: calc((var(--p, 0) - .55) * 3); transform: translateY(calc((1 - min(1, var(--p, 0) * 1.8)) * 20px)); }
+.hero__lead { font-size: clamp(18px, 1.7vw, 22px); max-width: 34ch; }
+.hero__note { position: absolute; bottom: 24px; right: var(--pad); font-size: 13px; color: var(--muted); opacity: calc(1 - var(--p, 0) * 5); }
+
+/* work: a type specimen sheet */
+.specimen { list-style: none; margin-top: clamp(40px, 6vw, 80px); border-top: 2px solid var(--fg); }
+.specimen li { display: grid; grid-template-columns: 70px 1fr 1.2fr; gap: 24px; align-items: baseline; padding: 26px 0; border-bottom: 1px solid var(--line); }
+.specimen .pt { font-size: 13px; color: var(--accent); font-weight: 700; }
+.specimen .pt::after { content: " נק׳"; font-weight: 400; color: var(--muted); }
+.specimen h3 { font-family: var(--display); font-weight: 500; }
+.specimen li:nth-child(1) h3 { font-size: clamp(34px, 4.2vw, 60px); }
+.specimen li:nth-child(2) h3 { font-size: clamp(30px, 3.5vw, 48px); }
+.specimen li:nth-child(3) h3 { font-size: clamp(26px, 2.8vw, 38px); }
+.specimen li:nth-child(4) h3 { font-size: clamp(22px, 2.2vw, 30px); }
+.specimen li:nth-child(5) h3 { font-size: clamp(20px, 1.8vw, 24px); }
+.specimen p { color: var(--muted); }
+
+.reviews { background: var(--fg); color: var(--bg); --muted: #a9b0bc; --line: rgba(233, 231, 225, .2); }
+.reviews .quote blockquote { font-size: clamp(30px, 3.6vw, 52px); font-weight: 500; }
+.contact__title { font-family: var(--display); font-weight: 900; font-size: clamp(44px, 7vw, 110px); line-height: 1; }
+.contact__phone { display: inline-block; margin-top: 22px; font-family: var(--display); font-size: clamp(34px, 5vw, 70px); color: var(--accent); }
+@media (max-width: 760px) {
+  .hero { height: 200vh; }
+  .press { font-size: 19vw; }
+  .specimen li { grid-template-columns: 50px 1fr; }
+  .specimen p { grid-column: 2; }
+}
+@media (prefers-reduced-motion: reduce) { .sort { transform: rotateY(180deg); } .hero__foot { opacity: 1; transform: none; } .hero { height: auto; } .hero__stage { position: relative; } }
