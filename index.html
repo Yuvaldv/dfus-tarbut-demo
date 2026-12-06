@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>דפוס תרבות | בית דפוס בחיפה</title>
-  <meta name="description" content="דפוס תרבות, בית דפוס ותיק בשיבת ציון 7 בחיפה. הדפסה, עימוד וגימור לעסקים ולפרטיים." />
+  <meta name="description" content="דפוס תרבות, בית דפוס ותיק בשיבת ציון 7 בחיפה. כרטיסי ביקור, חוברות, הזמנות, ניירת משרדית ופוסטרים, מהקובץ ועד הגיליון המוכן." />
   <meta name="robots" content="noindex, nofollow" />
   <meta name="theme-color" content="#e9e7e1" />
   <link rel="icon" href="favicon.svg?v=1" type="image/svg+xml" />
@@ -12,10 +12,13 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=1" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
   <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;900&family=Assistant:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="vendor/lenis.css" />
   <link rel="stylesheet" href="css/base.css?v=1" />
-  <link rel="stylesheet" href="css/theme.css?v=1" />
+  <link rel="stylesheet" href="css/sections.css?v=1" />
+  <link rel="stylesheet" href="css/fx.css?v=1" />
+  <link rel="stylesheet" href="css/theme.css?v=2" />
   <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"LocalBusiness","name":"דפוס תרבות","telephone":"+972-4-864-0831",
@@ -24,14 +27,22 @@
   </script>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol></svg>
+  <a class="wa-fab" href="https://wa.me/97248640831" target="_blank" rel="noopener" aria-label="שליחת הודעה לדפוס תרבות בוואטסאפ"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg><span>וואטסאפ</span></a>
   <a class="skip" href="#main">דילוג לתוכן</a>
+  <div class="progress" aria-hidden="true"></div>
   <header class="nav" data-nav>
     <a class="brand" href="#top" aria-label="דפוס תרבות, לראש הדף"><span class="brand__sort" aria-hidden="true">ד</span>דפוס תרבות</a>
     <nav class="nav__links" aria-label="ניווט ראשי">
-      <a href="#work">מה מדפיסים</a><a href="#reviews">לקוחות</a><a href="#contact">הגעה ושעות</a>
+      <a href="#work">מה מדפיסים</a><a href="#process">איך עובדים</a><a href="#reviews">לקוחות</a><a href="#haifa">חיפה</a><a href="#faq">שאלות</a><a href="#contact">הגעה ושעות</a>
     </nav>
     <a class="nav__call" href="tel:+97248640831"><bdi dir="ltr">04-864-0831</bdi></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="mmenu" aria-label="תפריט" data-burger><i></i><i></i></button>
   </header>
+  <div class="mmenu" id="mmenu" data-mmenu>
+    <a href="#work">מה מדפיסים</a><a href="#process">איך עובדים</a><a href="#reviews">לקוחות</a><a href="#haifa">חיפה</a><a href="#faq">שאלות</a><a href="#contact">הגעה ושעות</a>
+    <p><a href="tel:+97248640831"><bdi dir="ltr">04-864-0831</bdi></a></p>
+  </div>
 
   <main id="main">
     <section class="hero" id="top" data-hero aria-labelledby="hero-title">
@@ -46,46 +57,175 @@
         </h1>
         <div class="hero__foot">
           <p class="hero__lead">בית דפוס בשיבת ציון 7, חיפה.<br />עבודה מסודרת, מהקובץ ועד הגיליון המוכן.</p>
-          <a class="btn btn--solid" href="tel:+97248640831">להזמנת עבודה</a>
+          <div class="ctas hero__ctas"><a class="btn btn--solid" href="tel:+97248640831">להזמנת עבודה</a><a class="btn btn--wa" href="https://wa.me/97248640831" target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>וואטסאפ</a></div>
         </div>
         <p class="hero__note" aria-hidden="true">גללו כדי להדפיס</p>
       </div>
     </section>
 
+    <div class="band" aria-hidden="true">
+      <div class="band__track">
+        <span>הדפסה</span><i>❦</i><span>עימוד</span><i>❦</i><span>הגהה</span><i>❦</i><span>חיתוך</span><i>❦</i><span>כריכה</span><i>❦</i><span>גימור</span><i>❦</i><span>שיבת ציון 7, חיפה</span><i>❦</i>
+        <span>הדפסה</span><i>❦</i><span>עימוד</span><i>❦</i><span>הגהה</span><i>❦</i><span>חיתוך</span><i>❦</i><span>כריכה</span><i>❦</i><span>גימור</span><i>❦</i><span>שיבת ציון 7, חיפה</span><i>❦</i>
+      </div>
+    </div>
+
+    <section class="section colophon" aria-labelledby="colophon-title">
+      <div class="colophon__text">
+        <p class="eyebrow reveal">קולופון</p>
+        <h2 id="colophon-title" class="visually-hidden">על דפוס תרבות</h2>
+        <p class="colophon__scrub" data-scrub>בית דפוס ותיק בחיפה. כל עבודה עוברת אותה דרך: בדיקת קובץ, הגהה, הדפסה וגימור. רק אז היא יוצאת מהדלת, מסודרת ומוכנה.</p>
+        <dl class="colophon__facts reveal">
+          <div><dt>כתובת</dt><dd>שיבת ציון 7, חיפה</dd></div>
+          <div><dt>שעות</dt><dd>ראשון עד חמישי, 8:00 עד 17:00</dd></div>
+          <div><dt>נגישות</dt><dd>כניסה נגישה לכיסאות גלגלים</dd></div>
+          <div><dt>טלפון</dt><dd><a href="tel:+97248640831"><bdi dir="ltr">04-864-0831</bdi></a></dd></div>
+        </dl>
+      </div>
+      <figure class="media colophon__media reveal curtain">
+        <img src="https://images.unsplash.com/photo-1777428411919-7e758bc373b4?auto=format&fit=crop&w=1000&h=1250&q=74" alt="מכונת דפוס עתיקה" loading="lazy" />
+        <figcaption>מסורת של דפוס, עם ציוד של היום</figcaption>
+      </figure>
+    </section>
+
     <section class="section work" id="work" aria-labelledby="work-title">
-      <h2 id="work-title" class="h2 reveal">מה יוצא מהדפוס</h2>
-      <p class="lead reveal">כל עבודה מקבלת את אותו יחס: בדיקת קובץ, הגהה, הדפסה וגימור, ורק אז היא יוצאת מהדלת.</p>
+      <div class="head">
+        <div>
+          <p class="eyebrow reveal">גיליון דוגמה</p>
+          <h2 id="work-title" class="h2" data-split>מה יוצא <mark class="hl">מהדפוס.</mark></h2>
+        </div>
+        <p class="lead reveal">חמש משפחות של עבודות, כמו גופנים בגיליון דוגמה. מהגדול לקטן, וכולן מקבלות אותו יחס.</p>
+      </div>
       <ol class="specimen">
-        <li class="reveal"><span class="pt">72</span><h3>כרטיסי ביקור</h3><p>נייר עבה, חיתוך נקי, צבע שנראה כמו על המסך.</p></li>
-        <li class="reveal"><span class="pt">48</span><h3>חוברות ועלונים</h3><p>עימוד, הדפסה וכריכה לחוברות, קטלוגים ופליירים.</p></li>
-        <li class="reveal"><span class="pt">36</span><h3>הזמנות ומעטפות</h3><p>לאירועים, לשמחות ולמשרד, בכמויות קטנות או גדולות.</p></li>
-        <li class="reveal"><span class="pt">24</span><h3>ניירת משרדית</h3><p>פנקסים, טפסים, נייר מכתבים וכל מה שעסק צריך.</p></li>
-        <li class="reveal"><span class="pt">18</span><h3>פוסטרים ושילוט</h3><p>הדפסות בגודל גדול לחלון, לאירוע או לקיר.</p></li>
+        <li class="reveal"><span class="pt">72</span><h3>כרטיסי ביקור</h3><p>נייר עבה, חיתוך נקי, צבע שנראה כמו על המסך.</p><img src="https://images.unsplash.com/photo-1777652918682-dec5c79d1301?auto=format&fit=crop&w=520&h=360&q=70" alt="כרטיסי ביקור" loading="lazy" /></li>
+        <li class="reveal"><span class="pt">48</span><h3>חוברות ועלונים</h3><p>עימוד, הדפסה וכריכה לחוברות, קטלוגים ופליירים.</p><img src="https://images.unsplash.com/photo-1658863025658-4a259cc68fc9?auto=format&fit=crop&w=520&h=360&q=70" alt="חוברות ודוגמאות נייר" loading="lazy" /></li>
+        <li class="reveal"><span class="pt">36</span><h3>הזמנות ומעטפות</h3><p>לאירועים, לשמחות ולמשרד, בכמויות קטנות או גדולות.</p><img src="https://images.unsplash.com/photo-1763414902882-4e9d4f8e6275?auto=format&fit=crop&w=520&h=360&q=70" alt="הזמנה מודפסת" loading="lazy" /></li>
+        <li class="reveal"><span class="pt">24</span><h3>ניירת משרדית</h3><p>פנקסים, טפסים, נייר מכתבים וכל מה שעסק צריך.</p><img src="https://images.unsplash.com/photo-1562240020-ce31ccb0fa7d?auto=format&fit=crop&w=520&h=360&q=70" alt="ערימת נייר" loading="lazy" /></li>
+        <li class="reveal"><span class="pt">18</span><h3>פוסטרים ושילוט</h3><p>הדפסות בגודל גדול לחלון, לאירוע או לקיר.</p><img src="https://images.unsplash.com/photo-1563050860-87d45eaaeabb?auto=format&fit=crop&w=520&h=360&q=70" alt="פוסטרים" loading="lazy" /></li>
       </ol>
     </section>
 
-    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
-      <h2 id="reviews-title" class="h2 reveal">מה אומרים הלקוחות</h2>
-      <div class="quotes">
-        <figure class="quote reveal"><blockquote>"מקום ותיק מקצועי, אנשים זהב..."</blockquote><figcaption>LEANDRO, ביקורת בגוגל</figcaption></figure>
-        <figure class="quote reveal"><blockquote>"מקום מקצועי ושירותי להפליא"</blockquote><figcaption>Etai Miller, ביקורת בגוגל</figcaption></figure>
+    <section class="section presssteps" id="process" aria-labelledby="process-title">
+      <div class="head">
+        <div>
+          <p class="eyebrow reveal">סדר העבודה</p>
+          <h2 id="process-title" class="h2" data-split>ארבעה גיליונות, אחד על השני.</h2>
+        </div>
+        <p class="lead reveal">כך עבודה עוברת בדפוס. כל שלב נבדק לפני שעוברים לבא.</p>
       </div>
-      <a class="gmore reveal" href="https://www.google.com/maps/place/?q=place_id:ChIJGQ63iDW6HRURJ5Jk0GIGit8" target="_blank" rel="noopener">לביקורות בגוגל</a>
+      <div class="stack sheetstack" data-stack>
+        <article class="stack__card sheet">
+          <div class="sheet__text"><span class="sheet__no">א</span><h3>קובץ</h3><p>מביאים קובץ מוכן או רעיון. בודקים גודל, שוליים, רזולוציה וצבעים, כדי שלא יהיו הפתעות בהמשך.</p></div>
+          <div class="sheet__img"><img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=1000&h=760&q=72" alt="עמדת עיצוב עם מחשב" loading="lazy" /></div>
+        </article>
+        <article class="stack__card sheet">
+          <div class="sheet__text"><span class="sheet__no">ב</span><h3>הגהה</h3><p>לפני שמדפיסים כמות, עוברים יחד על הגהה. מתקנים טקסט, מיישרים, ובוחרים נייר.</p></div>
+          <div class="sheet__img"><img src="https://images.unsplash.com/photo-1715154470884-1c2be0b0129f?auto=format&fit=crop&w=1000&h=760&q=72" alt="זכוכית מגדלת על סקאלת צבעים" loading="lazy" /></div>
+        </article>
+        <article class="stack__card sheet">
+          <div class="sheet__text"><span class="sheet__no">ג</span><h3>הדפסה</h3><p>הגיליונות עולים למכונה. בודקים את הראשונים מול ההגהה, ורק אז ממשיכים לכל הכמות.</p></div>
+          <div class="sheet__img"><img src="https://images.unsplash.com/photo-1595142571206-88f8c64a9845?auto=format&fit=crop&w=1000&h=760&q=72" alt="גליל דיו של מכונת דפוס" loading="lazy" /></div>
+        </article>
+        <article class="stack__card sheet">
+          <div class="sheet__text"><span class="sheet__no">ד</span><h3>גימור</h3><p>חיתוך, קיפול וכריכה. העבודה נארזת ומחכה לאיסוף בשיבת ציון 7.</p></div>
+          <div class="sheet__img"><img src="https://images.unsplash.com/photo-1794731552667-9c0a0ba37230?auto=format&fit=crop&w=1000&h=760&q=72" alt="מכונת חיתוך נייר" loading="lazy" /></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery" data-gallery aria-labelledby="gallery-title">
+      <div class="gallery__pin">
+        <div class="gallery__head">
+          <div>
+            <p class="eyebrow reveal">בית הדפוס</p>
+            <h2 id="gallery-title" class="h2" data-split>עופרת, עץ, דיו ונייר.</h2>
+          </div>
+        </div>
+        <div class="gallery__track">
+          <figure><img src="https://images.unsplash.com/photo-1778167093244-33d90e4f76c2?auto=format&fit=crop&w=800&h=1000&q=72" alt="אותיות עופרת במגש" loading="lazy" /><figcaption>אותיות עופרת</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1436918898788-ebce04d38e46?auto=format&fit=crop&w=800&h=800&q=72" alt="חותמות עץ" loading="lazy" /><figcaption>אותיות עץ</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1777428412062-fdd7adb16d36?auto=format&fit=crop&w=1000&h=750&q=72" alt="מכונת סדר עתיקה" loading="lazy" /><figcaption>מכונת הסדר</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1763951156273-277f40324302?auto=format&fit=crop&w=800&h=1000&q=72" alt="מכבש דפוס עתיק" loading="lazy" /><figcaption>המכבש</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1581079289196-67865ea83118?auto=format&fit=crop&w=800&h=800&q=72" alt="מניפת דוגמאות נייר" loading="lazy" /><figcaption>סוגי נייר</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1470790376778-a9fbc86d70e2?auto=format&fit=crop&w=1000&h=750&q=72" alt="דפים מפוזרים" loading="lazy" /><figcaption>גיליונות</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1693658353360-10f7326e7113?auto=format&fit=crop&w=800&h=1000&q=72" alt="מכונת חיתוך" loading="lazy" /><figcaption>החיתוך</figcaption></figure>
+        </div>
+        <div class="gallery__bar"><span></span></div>
+      </div>
+    </section>
+
+    <section class="section proofs" id="reviews" aria-labelledby="reviews-title">
+      <div class="reviews2__top">
+        <div>
+          <p class="eyebrow reveal">הגהות מהלקוחות</p>
+          <h2 id="reviews-title" class="h2" data-split>ביקורות חמישה כוכבים מגוגל.</h2>
+        </div>
+        <a class="gbadge" href="https://www.google.com/maps/place/?q=place_id:ChIJGQ63iDW6HRURJ5Jk0GIGit8" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2.1-1.9 3.3-4.8 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.2a6.6 6.6 0 0 1 0-4.3V7.1H2.1a11 11 0 0 0 0 9.9z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg>לביקורות בגוגל</a>
+      </div>
+      <ol class="proofs__list">
+        <li class="tilt reveal"><span class="pt">72</span><blockquote>״מקום ותיק מקצועי, אנשים זהב...״</blockquote><cite><span class="stars" aria-label="5 כוכבים">★★★★★</span><span lang="en">LEANDRO</span></cite></li>
+        <li class="tilt reveal"><span class="pt">60</span><blockquote>״יופי של מקום, שירות אדיב מהיר ומקצועי״</blockquote><cite><span class="stars" aria-label="5 כוכבים">★★★★★</span><span lang="en">daniel perez</span></cite></li>
+        <li class="tilt reveal"><span class="pt">48</span><blockquote>״מקום מקצועי ושירותי להפליא״</blockquote><cite><span class="stars" aria-label="5 כוכבים">★★★★★</span><span lang="en">Etai Miller</span></cite></li>
+        <li class="tilt reveal"><span class="pt">42</span><blockquote>״שנים עובדים איתם ומרוצים״</blockquote><cite><span class="stars" aria-label="5 כוכבים">★★★★★</span><span>גימו בע״מ, סניף חיפה</span></cite></li>
+        <li class="tilt reveal"><span class="pt">36</span><blockquote>״מקום ואנשים טובים״</blockquote><cite><span class="stars" aria-label="5 כוכבים">★★★★★</span><span>חיים בגירוב</span></cite></li>
+      </ol>
+    </section>
+
+    <section class="haifa" id="haifa" aria-labelledby="haifa-title">
+      <figure class="haifa__frame" data-zoom><img src="https://images.unsplash.com/photo-1758555835963-a81e671ccbfb?auto=format&fit=crop&w=2000&h=1200&q=72" alt="נוף העיר חיפה והנמל" loading="lazy" /></figure>
+      <div class="haifa__text">
+        <p class="eyebrow reveal">חיפה</p>
+        <h2 id="haifa-title" class="h2" data-split>בית דפוס בלב העיר.</h2>
+        <p class="reveal">בשיבת ציון 7 בחיפה, עם כניסה נגישה. יש לקוחות מהעיר שעובדים איתנו כבר שנים, וקופצים לאסוף עבודה בדרך.</p>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="faq__head">
+        <p class="eyebrow reveal">שאלות</p>
+        <h2 id="faq-title" class="h2" data-split>לפני שמגיעים לדפוס.</h2>
+      </div>
+      <div class="faq__list">
+        <details class="reveal" open><summary>איך מעבירים קובץ להדפסה?</summary><div><p>אפשר לשלוח בוואטסאפ או להביא את הקובץ לבית הדפוס. אם יש שאלות על הפורמט, התקשרו ונעבור על זה יחד.</p></div></details>
+        <details class="reveal"><summary>תמיד יש הגהה לפני הדפסה?</summary><div><p>כן. לפני הדפסת הכמות עוברים על הגהה, כדי לתקן טעויות כשזה עוד זול ופשוט.</p></div></details>
+        <details class="reveal"><summary>מה שעות הפתיחה?</summary><div><p>ראשון עד חמישי, 8:00 עד 17:00. שישי ושבת סגור. כדאי להתקשר לפני שמגיעים לאסוף, ולוודא שהעבודה מוכנה.</p></div></details>
+        <details class="reveal"><summary>יש נגישות?</summary><div><p>כן, יש כניסה נגישה לכיסאות גלגלים.</p></div></details>
+        <details class="reveal"><summary>אתם עובדים גם עם עסקים באופן קבוע?</summary><div><p>כן. חלק מהלקוחות עובדים עם דפוס תרבות כבר שנים, על ניירת משרדית, כרטיסי ביקור ועבודות חוזרות.</p></div></details>
+      </div>
+    </section>
+
+    <section class="ctaband" data-zoom aria-labelledby="cta-title">
+      <img src="https://images.unsplash.com/photo-1778167093244-33d90e4f76c2?auto=format&fit=crop&w=2000&h=1200&q=72" alt="" loading="lazy" />
+      <p class="eyebrow reveal">יש עבודה?</p>
+      <h2 id="cta-title" class="h2" data-split>שלחו את הקובץ, נחזור עם הגהה.</h2>
+      <p class="reveal">כרטיסי ביקור, חוברות, הזמנות או ניירת למשרד. דפוס תרבות, שיבת ציון 7, חיפה.</p>
+      <div class="ctas reveal">
+        <a class="btn btn--wa" href="https://wa.me/97248640831" target="_blank" rel="noopener" data-magnetic><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>שליחה בוואטסאפ</a>
+        <a class="btn btn--line" href="tel:+97248640831">התקשרו <bdi dir="ltr">04-864-0831</bdi></a>
+      </div>
     </section>
 
     <section class="section contact" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title" class="contact__title reveal">שיבת ציון 7, חיפה</h2>
+      <p class="eyebrow reveal">הגעה ושעות</p>
+      <h2 id="contact-title" class="contact__title" data-split>שיבת ציון 7, חיפה</h2>
       <a class="contact__phone reveal" href="tel:+97248640831"><bdi dir="ltr">04-864-0831</bdi></a>
       <dl class="facts reveal">
         <div><dt>ראשון עד חמישי</dt><dd>8:00 עד 17:00</dd></div>
-        <div><dt>שישי ושבת</dt><dd>סגור</dd></div>
+        <div><dt>וואטסאפ</dt><dd><a class="wa-link" href="https://wa.me/97248640831" target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>שליחת הודעה</a></dd></div>
         <div><dt>לפני שמגיעים</dt><dd>כדאי להתקשר ולוודא שהעבודה מוכנה</dd></div>
       </dl>
       <div class="map reveal"><iframe title="מפה: דפוס תרבות, שיבת ציון 7 חיפה" src="https://maps.google.com/maps?q=32.8175186,34.9982752&z=16&hl=iw&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
     </section>
   </main>
 
-  <footer class="footer"><span>© דפוס תרבות, חיפה</span><a href="#top">חזרה למעלה</a></footer>
+  <footer class="footer-wrap">
+    <div class="footer__xl" aria-hidden="true"><div class="word">דפוס תרבות</div></div>
+    <div class="footer__cols">
+      <div><h4>בדפוס</h4><a href="#work">מה מדפיסים</a><a href="#process">סדר העבודה</a><a href="#faq">שאלות נפוצות</a></div>
+      <div><h4>יצירת קשר</h4><a href="tel:+97248640831"><bdi dir="ltr">04-864-0831</bdi></a><a class="wa-link" href="https://wa.me/97248640831" target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>וואטסאפ</a><span>שיבת ציון 7, חיפה</span></div>
+      <div><h4>דפוס תרבות</h4><span>© בית דפוס, חיפה</span><a href="#top">חזרה למעלה ↑</a></div>
+    </div>
+  </footer>
   <nav class="actionbar" aria-label="פעולות מהירות">
     <a href="tel:+97248640831">התקשרו</a>
     <a href="https://www.google.com/maps/search/?api=1&query=32.8175186,34.9982752&query_place_id=ChIJGQ63iDW6HRURJ5Jk0GIGit8" target="_blank" rel="noopener">ניווט</a>
@@ -94,5 +234,7 @@
   <script src="vendor/lenis.min.js"></script>
   <script src="js/hero.js?v=1"></script>
   <script src="js/kit.js?v=1"></script>
+  <script src="js/sections.js?v=1"></script>
+  <script src="js/fx.js?v=1"></script>
 </body>
 </html>
